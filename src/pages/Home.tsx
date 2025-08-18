@@ -28,7 +28,8 @@ function Home() {
     return (
         <div className="home-container">
             <p className="scaling-text">
-                Currently a student at the University of Washington,<br></br> interested in neuroscience, computer vision, robotics, and math.
+                I'm a computer science student at the University of Washington,<br></br> I'm broadly
+                interested in neuroscience, computer vision, and robotics.
             </p>
         </div>
     );
