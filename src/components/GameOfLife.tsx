@@ -43,7 +43,6 @@ const GameOfLife: React.FC = () => {
         p.fill(0, 20);
         p.noStroke();
         p.rect(0, 0, p.width, p.height);
-        drawUnderMouse();
         step();
         paint();
       };
