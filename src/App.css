@@ -1,185 +1,23 @@
-/* Font */
-@font-face {
-  font-family: 'Script';
-  src: url('/AnthonioScript.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
 }
 
-/* Reset and Global Styles */
-* {
-  box-sizing: border-box;
+.bio {
+  width: min(540px, 100%);
+  background: #111;
+  color: #fff;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
 
-html {
-  background-color: black;
-  font-size: 2vh;
-}
-
-body {
-  background-color: rgb(15, 15, 15);
-  color: white;
-  font-family: 'Forum', sans-serif;
+.bio p {
   margin: 0;
-  padding: 0;
-  padding-top: 60px;
-  font-size: 1.2rem;
 }
 
-/* Navigation */
-.main-nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  padding: 1rem 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  z-index: 1000;
-  transition: all 1s ease;
-}
-
-.site-title {
-  margin: 3vh 0;
-  font-size: max(3vw, 40px);
-  text-shadow: 0 0 6px rgba(255, 255, 255, 0.3);
-}
-
-.nav-divider {
-  width: 15rem;
-  border: none;
-  border-top: 2px solid #ccc;
-  margin: 0.5rem 0;
-  opacity: 30%;
-}
-
-.nav-links {
-  display: flex;
-  gap: 1.5rem;
-  justify-content: center;
-}
-
-.nav-links a {
-  color: white;
-  text-decoration: none;
-  font-size: 1rem;
-  transition: all 0.5s ease;
-}
-
-.nav-links a:hover {
-  color: #ffffff;
-  text-shadow: 0 0 10px #ffffff;
-}
-
-/* Typography */
-h1,
-h2 {
-  /* Add shared heading styles here if needed */
-}
-
-h1 {
-  font-size: 10vw;
-  font-family: 'Forum';
-  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
-}
-
-.proj-title {
-  margin-top: 1.4rem;
-  margin-bottom: 0;
-  /* font-family: "Ubuntu Mono", monospace; */
-  font-weight: 10;
-  font-size: min(5vw, 2.5rem);
-  font-style: normal;
-  text-align: center;
-}
-
-/* Home Page */
-.home-container {
-  right: 0;
-  width: 100%;
-  text-align: center;
-  top: 40vh;
-  padding: 20vw;
-  font-size: max(2vw, 25px);
-}
-
-/* 
-.scaling-text {
-  animation: scaling 3s ease-in-out infinite;
-} */
-
-@keyframes scaling {
-  0% {
-    transform: scale(1);
-  }
-
-  50% {
-    transform: scale(1.02, 1);
-  }
-
-  100% {
-    transform: scale(1);
-  }
-}
-
-/* Work Page */
-.work-page {
-  margin-top: max(10vw, 20vh);
-}
-
-.proj-box {
-  background-color: rgb(20, 20, 20);
-  width: min(70%, 1500px);
-  padding: min(10vw, 100px);
-  padding-top: 0.5vh;
-  padding-bottom: 1vh;
-  margin: 10vh auto;
-  border-radius: 0.5vh;
-  transition: all 1s ease;
-  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
-}
-
-.proj-content {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 2rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 2vh;
-  margin-bottom: 5vh;
-}
-
-.proj-box:hover {
-  transform: scale(1.1);
-}
-
-.proj-desc {
-  display: flex;
-  flex: 1 1 40%;
-  min-width: 260px;
-  text-align: left;
-  padding: 20px;
-}
-
-/* Misc */
-#root {
-  width: 100%;
-  height: 100%;
-}
-
-hr {
-  margin-left: 0;
-}
-
-.gol {
-  border: 2px solid rgba(255, 255, 255, 0.8);
-}
-
-.gol_title {
-  text-align: center;
-  margin-top: 15vh;
+.break {
+  display: block;
+  height: 0.75rem;
 }

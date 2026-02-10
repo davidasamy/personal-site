@@ -1,27 +1,20 @@
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom'
-import Home from './pages/Home'
-import Work from './pages/Work'
-import Life from './pages/Life'
 import './App.css'
 
 function App() {
   return (
-    <Router>
-      <nav className="main-nav">
-        <h1 className="site-title">David Samy</h1>
-        <div className="nav-links">
-          <Link to="/">main</Link>
-          <Link to="/Work">work</Link>
-          <Link to="/Life">life</Link>
-        </div>
-      </nav>
-
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/Work" element={<Work />} />
-        <Route path="/Life" element={<Life />} />
-      </Routes>
-    </Router>
+    <main className="page">
+      <section className="bio">
+        <p>
+          Hi, I'm David. I'm from San Diego and attend the University of Washington.
+          <span className="break" />
+          I like to create powerful tools to solve interesting problems. I will be at Palantir in
+          Summer 2026 and previously worked on projects at Google, Salk Institute and Bing Brunton
+          lab @ UW.
+          <span className="break" />
+          Reach out to me at davidasamy@gmail.com.
+        </p>
+      </section>
+    </main>
   )
 }
 
