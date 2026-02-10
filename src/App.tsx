@@ -9,9 +9,10 @@ function App() {
           <span className="break" />
           I like to create powerful tools to solve interesting problems. I will be at Palantir in
           Summer 2026 and previously worked on projects at Google, Salk Institute and Bing Brunton
-          lab @ UW.
+          lab at UW.
           <span className="break" />
-          Reach out to me at davidasamy@gmail.com.
+          Reach out to me
+          at davidasamy@gmail.com.{' '}
         </p>
       </section>
     </main>

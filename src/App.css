@@ -21,3 +21,15 @@
   display: block;
   height: 0.75rem;
 }
+
+.subtle-link {
+  color: #cfcfcf;
+  text-decoration: none;
+  border-bottom: 1px solid #2b2b2b;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.subtle-link:hover {
+  color: #fff;
+  border-color: #fff;
+}
